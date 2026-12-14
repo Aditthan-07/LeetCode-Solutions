@@ -1,9 +1,11 @@
 # ⚡ LeetCode Solutions & DSA Learning Log
 
+[![CI](https://github.com/Aditthan-07/LeetCode-Solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/LeetCode-Solutions/actions/workflows/ci.yml)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Aditthan-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)](https://leetcode.com/u/Aditthan/)
 [![C++](https://img.shields.io/badge/C++-267_Solutions-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](./cpp)
 [![Java](https://img.shields.io/badge/Java-28_Solutions-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](./java)
 [![MySQL](https://img.shields.io/badge/MySQL-50_Queries-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](./mysql)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 Personal collection of clean, optimized solutions for Data Structures, Algorithms, and Database queries solved on [LeetCode](https://leetcode.com/u/Aditthan/). Maintained as an offline practice log and quick revision journal.
 
