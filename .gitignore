@@ -1,0 +1,14 @@
+# Compiled binaries & bytecode
+*.class
+*.exe
+*.out
+*.o
+*.obj
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
